@@ -1,0 +1,78 @@
+// Sample posts data for testing the map
+export const samplePosts = [
+  {
+    id: 1,
+    user: 'Alex Morgan',
+    mood: 'Movie',
+    icon: '🎬',
+    description: 'Watching Dune 2 at PVR City Center around 6 PM — looking for 2 people to join!',
+    time: '6:00 PM',
+    location: 'PVR City Center',
+    distance: '0.3 km',
+    participantsNeeded: 2,
+    participantsJoined: 0,
+    createdAt: new Date().toISOString(),
+    longitude: -73.935242 + (Math.random() - 0.5) * 0.01,
+    latitude: 40.730610 + (Math.random() - 0.5) * 0.01
+  },
+  {
+    id: 2,
+    user: 'Sam Wilson',
+    mood: 'Café',
+    icon: '☕',
+    description: 'Grabbing coffee at Starbucks downtown — anyone nearby want to join?',
+    time: '3:30 PM',
+    location: 'Starbucks Downtown',
+    distance: '0.7 km',
+    participantsNeeded: 3,
+    participantsJoined: 1,
+    createdAt: new Date().toISOString(),
+    longitude: -73.935242 + (Math.random() - 0.5) * 0.01,
+    latitude: 40.730610 + (Math.random() - 0.5) * 0.01
+  },
+  {
+    id: 3,
+    user: 'Taylor Swift',
+    mood: 'Park',
+    icon: '🌳',
+    description: 'Going for a walk in Central Park — perfect weather for it!',
+    time: '5:00 PM',
+    location: 'Central Park',
+    distance: '1.2 km',
+    participantsNeeded: 5,
+    participantsJoined: 2,
+    createdAt: new Date().toISOString(),
+    longitude: -73.935242 + (Math.random() - 0.5) * 0.01,
+    latitude: 40.730610 + (Math.random() - 0.5) * 0.01
+  },
+  {
+    id: 4,
+    user: 'Chris Evans',
+    mood: 'Dinner',
+    icon: '🍽️',
+    description: 'Looking for someone to share a pizza at Giorno\'s — 50% off today!',
+    time: '8:00 PM',
+    location: 'Giorno\'s Pizza',
+    distance: '0.5 km',
+    participantsNeeded: 1,
+    participantsJoined: 0,
+    createdAt: new Date().toISOString(),
+    longitude: -73.935242 + (Math.random() - 0.5) * 0.01,
+    latitude: 40.730610 + (Math.random() - 0.5) * 0.01
+  },
+  {
+    id: 5,
+    user: 'Emma Watson',
+    mood: 'Gaming',
+    icon: '🎮',
+    description: 'Playing Valorant online — looking for teammates!',
+    time: '9:00 PM',
+    location: 'Online',
+    distance: 'Remote',
+    participantsNeeded: 3,
+    participantsJoined: 1,
+    createdAt: new Date().toISOString(),
+    longitude: -73.935242 + (Math.random() - 0.5) * 0.01,
+    latitude: 40.730610 + (Math.random() - 0.5) * 0.01
+  }
+];

@@ -1,0 +1,232 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F8F8F8;
+  --foreground: #333333;
+  --primary: #FF4500;
+  --accent: #00CED1;
+}
+
+.dark {
+  --background: #1A1A1A;
+  --foreground: #ffffff;
+  --primary: #FF4500;
+  --accent: #00CED1;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-accent: var(--accent);
+  --font-sans: 'Inter', sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Glassmorphism effect */
+.glass {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.dark .glass {
+  background: rgba(30, 41, 59, 0.25);
+  border: 1px solid rgba(30, 41, 59, 0.18);
+}
+
+/* Card gradients */
+.card-gradient {
+  background: linear-gradient(135deg, #FF4500, #00CED1, #FFD900);
+}
+
+/* Smooth transitions */
+.transition-all {
+  transition-property: all;
+  transition-duration: 300ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+/* Fade out animation */
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+.fade-out {
+  animation: fadeOut 0.3s ease-out forwards;
+}
+
+/* Staggered fade in for lists */
+.staggered-fade-in > * {
+  opacity: 0;
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+.staggered-fade-in > :nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.staggered-fade-in > :nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.staggered-fade-in > :nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.staggered-fade-in > :nth-child(4) {
+  animation-delay: 0.4s;
+}
+
+.staggered-fade-in > :nth-child(5) {
+  animation-delay: 0.5s;
+}
+
+.staggered-fade-in > :nth-child(6) {
+  animation-delay: 0.6s;
+}
+
+/* Dark mode specific styles */
+.dark body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.dark .bg-white {
+  background-color: #1e293b;
+}
+
+.dark .bg-white\/50 {
+  background-color: rgba(30, 41, 59, 0.5);
+}
+
+.dark .bg-white\/30 {
+  background-color: rgba(30, 41, 59, 0.3);
+}
+
+.dark .text-gray-900 {
+  color: #f1f5f9;
+}
+
+.dark .text-gray-600 {
+  color: #94a3b8;
+}
+
+.dark .text-gray-500 {
+  color: #64748b;
+}
+
+.dark .border-gray-200 {
+  border-color: #334155;
+}
+
+.dark .border-gray-300 {
+  border-color: #475569;
+}
+
+.dark .bg-gray-200 {
+  background-color: #334155;
+}
+
+.dark .bg-gray-100 {
+  background-color: #1e293b;
+}
+
+.dark .text-gray-700 {
+  color: #cbd5e1;
+}
+
+.dark .bg-red-600 {
+  background-color: #dc2626;
+}
+
+.dark .hover\:bg-gray-50:hover {
+  background-color: #334155;
+}
+
+.dark .hover\:bg-red-700:hover {
+  background-color: #b91c1c;
+}
+
+.dark .hover\:bg-indigo-700:hover {
+  background-color: #4338ca;
+}
+
+/* Toggle switch styles */
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 44px;
+  height: 24px;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle-slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: .4s;
+  border-radius: 24px;
+}
+
+.toggle-slider:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: .4s;
+  border-radius: 50%;
+}
+
+input:checked + .toggle-slider {
+  background-color: #FF4500;
+}
+
+input:checked + .toggle-slider:before {
+  transform: translateX(20px);
+}
+
+.dark input:checked + .toggle-slider {
+  background-color: #FF4500;
+}
